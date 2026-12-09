@@ -1,0 +1,53 @@
+{
+ "version": 2,
+ "files": {
+  "skills/walk.npz": {
+   "from": "walk.npz",
+   "sha256": "9dd852ebe251145fca89d66cc175fa8a5341a3b3f3ebfa19c83a491e0d081a6a"
+  },
+  "skills/run.npz": {
+   "from": "run3",
+   "sha256": "8fcaf08bbbc988df313e42f94bd03269002169e531321cc6a229609be5786613"
+  },
+  "skills/hop.npz": {
+   "from": "hop2",
+   "sha256": "d1e19f44bd43db776984ab63de1075e286e4bef537dfb262c86b95bb4ebb481a"
+  },
+  "skills/stairs.npz": {
+   "from": "rough1",
+   "sha256": "f417fd4de49bdaf02c4f385bded38634ed8821dadac39b02f276f5180d6e4c8b"
+  },
+  "body.json": {
+   "sha256": "b78c256ba7eff4502db9fb28cb5f78e7482163fa53000aa6444dacbd7a8f6b6c"
+  },
+  "skills/rough.npz": {
+   "from": "rough2",
+   "sha256": "9206fd53c35ad2e6f83ef9f1b85151f9c723b7b5bf3bddb85e31ca3361272b25"
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09 01:53",
+   "note": "first set",
+   "files": [
+    "body.json",
+    "skills/walk.npz",
+    "skills/run.npz",
+    "skills/hop.npz",
+    "skills/stairs.npz"
+   ]
+  },
+  {
+   "version": 2,
+   "date": "2026-12-09 03:33",
+   "note": "walk practised against shoves; rougher ground",
+   "files": [
+    "body.json",
+    "skills/walk.npz",
+    "skills/rough.npz"
+   ]
+  }
+ ],
+ "date": "2026-12-09 03:33"
+}
