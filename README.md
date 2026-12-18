@@ -145,6 +145,8 @@ A day pack is a zip of plain text: `events.jsonl` (one event per line), `health.
 
 ## Rights
 
-The robot's design, body model and skills are © Safa Tharib. You may run the trainer and send results. Please do not republish the body model or the skills elsewhere.
+The trainer's program code (the `trainer/` folder) is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License, version 3 or (at your option) any later version. See `LICENSE`.
+
+The robot's design, body model (`updates/body.json`) and skills (`updates/skills/`) are © Safa Tharib and are not covered by that licence. You may run the trainer and send results. Please do not republish the body model or the skills elsewhere.
 
 Design by Safa Tharib.
